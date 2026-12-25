@@ -108,6 +108,46 @@
 
         .notice p { margin: 0; }
 
+        .screenshot-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .screenshot-card {
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--bg-page);
+            text-align: center;
+        }
+
+        .screenshot-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+        }
+
+        .screenshot-caption {
+            margin-top: 8px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            line-height: 1.4;
+        }
+
+        details {
+            margin-top: 16px;
+            color: var(--text-muted);
+        }
+
+        summary {
+            color: var(--accent-primary);
+            cursor: pointer;
+            font-weight: 700;
+        }
+
         @media (max-width: 520px) {
             main { padding: 24px 16px; }
             h1 { font-size: 1.8rem; }
@@ -124,8 +164,8 @@
         <section>
             <h2>1. Ustaw ścieżkę na 3 bajty</h2>
             <ol>
-                <li>Otwórz <strong>Ustawienia</strong> (ikona koła zębatego) w aplikacji Companion.</li>
-                <li>W <strong>Network Settings</strong> ustaw <strong>Domyślny rozmiar hasha ścieżki</strong> na <strong>3 bajty</strong>.</li>
+                <li>Otwórz <strong>Ustawienia</strong> (ikona koła zębatego) w aplikacji MeshCore.</li>
+                <li>W <strong>Ustawienia sieci</strong> ustaw <strong>Domyślny rozmiar hasha ścieżki</strong> na <strong>3 bajty</strong>.</li>
                 <li>Zapisz zmiany, klikając ikonę ✓.</li>
             </ol>
         </section>
@@ -133,10 +173,86 @@
         <section>
             <h2>2. Ustaw scope dla kanału</h2>
             <ol>
-                <li>Otwórz kanał, na którym chcesz pisać, i wybierz menu ⋮.</li>
-                <li>Wybierz <strong>Ustaw zakres regionu</strong> (<em>Set Region Scopes</em>) i wskaż swój region, np. <code>pl</code>, <code>pl/ds</code> lub <code>pl/ds/wro</code>.</li>
-                <li>Powtórz dla pozostałych kanałów. Scope jest ustawiany osobno dla każdego kanału.</li>
+                <li>Otwórz kanał, na którym chcesz pisać, i wybierz menu <strong>⋮</strong>.</li>
+                <li>Wybierz <strong>Ustaw zakres regionu</strong> i wskaż swój region, np. <code>pl</code>, <code>zachod</code> lub <code>pl-ds</code>.</li>
+                <li>Powtórz dla pozostałych kanałów. Scope jest ustawiany osobno dla każdego kanału. Listę kanałów znajdziesz tutaj: <a href="https://j4c0s.github.io/zachod/kanaly.html">Kanały w Aplikacji – Zalecane Kanały i Zasięgi</a>.</li>
             </ol>
+
+            <div class="screenshot-grid">
+                <div class="screenshot-card">
+                    <a href="region1.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                        <img src="region1.jpg" alt="Widok czatu z zaznaczonym menu trzech kropek">
+                    </a>
+                    <div class="screenshot-caption">Otwórz menu opcji kanału.</div>
+                </div>
+                <div class="screenshot-card">
+                    <a href="region2.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                        <img src="region2.jpg" alt="Menu z opcją Ustaw zakres regionu">
+                    </a>
+                    <div class="screenshot-caption">Wybierz <strong>Ustaw zakres regionu</strong>.</div>
+                </div>
+            </div>
+
+            <details>
+                <summary>Więcej zrzutów ekranu: wykrywanie, dodawanie i sprawdzanie regionów</summary>
+                <p>Jeśli regionu nie ma na liście, możesz wykryć regiony rozgłaszane przez pobliskie repeatery albo dodać region ręcznie.</p>
+                <div class="screenshot-grid">
+                    <div class="screenshot-card">
+                        <a href="region3.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region3.jpg" alt="Ekran wyboru regionu z otwartym menu opcji">
+                        </a>
+                        <div class="screenshot-caption">W menu opcji wybierz „Wykryj regiony”.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region4.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region4.jpg" alt="Menu z opcją Wykryj regiony">
+                        </a>
+                        <div class="screenshot-caption">Wybierz opcję <strong>Wykryj regiony</strong>.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region5.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region5.jpg" alt="Ekran wykrywania regionów z przyciskiem skanowania">
+                        </a>
+                        <div class="screenshot-caption">Uruchom wykrywanie regionów z pobliskich repeaterów.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region6.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region6.jpg" alt="Lista wykrytych regionów z przyciskiem Dodaj">
+                        </a>
+                        <div class="screenshot-caption">Kliknij <strong>Dodaj</strong> przy regionie, który chcesz zapisać.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region7.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region7.jpg" alt="Ikona plusa na ekranie wyboru regionu">
+                        </a>
+                        <div class="screenshot-caption">Aby dodać region ręcznie, kliknij ikonę <strong>+</strong>.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region8.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region8.jpg" alt="Formularz dodawania regionu z wpisaną nazwą pl">
+                        </a>
+                        <div class="screenshot-caption">Wpisz nazwę regionu i zapisz ikoną ✓.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region9.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region9.jpg" alt="Wybór regionu pl z listy">
+                        </a>
+                        <div class="screenshot-caption">Wybierz region z listy, aby przypisać go do kanału.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region10.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region10.jpg" alt="Nagłówek kanału z ustawionym regionem pl">
+                        </a>
+                        <div class="screenshot-caption">Ustawiony region zobaczysz pod nazwą kanału.</div>
+                    </div>
+                    <div class="screenshot-card">
+                        <a href="region11.jpg" target="_blank" title="Kliknij, aby powiększyć zdjęcie">
+                            <img src="region11.jpg" alt="Przykład informacji o ścieżce 3-bajtowej i regionie pl">
+                        </a>
+                        <div class="screenshot-caption">Przykład wiadomości z informacją o ścieżce i regionie.</div>
+                    </div>
+                </div>
+            </details>
         </section>
 
         <div class="notice">
@@ -144,8 +260,7 @@
         </div>
 
         <p>
-            <a href="companion-regiony.html">Zobacz instrukcję ze zrzutami ekranu</a>
-            · <a href="regiony.html">Poznaj dostępne regiony</a>
+            <a href="regiony.html">Poznaj dostępne regiony i zasięgi</a>
         </p>
     </main>
 </body>
