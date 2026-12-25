@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Krótka instrukcja dla początkujących: ustaw 3-bajtową ścieżkę i scope w MeshCore Companion.">
+    <title>Pierwsze kroki w sieci MeshCore</title>
+    <style>
+        :root {
+            --bg-page: #fbfbf9;
+            --bg-card: #ffffff;
+            --text-main: #1c2d1e;
+            --text-muted: #536455;
+            --border: #e1e7e2;
+            --accent-primary: #2d7d46;
+            --bg-warn: #fdf8f5;
+            --border-warn: #fbe6de;
+            --accent-warn: #e07a5f;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-page: #101911;
+                --bg-card: #162418;
+                --text-main: #f0f4f1;
+                --text-muted: #8ca38f;
+                --border: #233827;
+                --accent-primary: #52b774;
+                --bg-warn: rgba(224, 122, 95, 0.08);
+                --border-warn: rgba(224, 122, 95, 0.2);
+                --accent-warn: #f39274;
+            }
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: var(--bg-page);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 32px 24px;
+        }
+
+        a { color: var(--accent-primary); }
+
+        .back {
+            display: inline-block;
+            margin-bottom: 24px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 2.2rem;
+            letter-spacing: -0.03em;
+        }
+
+        .intro {
+            margin: 0 0 28px;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            line-height: 1.55;
+        }
+
+        section, .notice {
+            margin: 18px 0;
+            padding: 20px 22px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--bg-card);
+        }
+
+        h2 {
+            margin: 0 0 12px;
+            font-size: 1.25rem;
+        }
+
+        p, li {
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        p { margin: 8px 0; }
+        ol { margin: 0; padding-left: 22px; }
+        li { padding-left: 3px; margin: 8px 0; }
+
+        code {
+            padding: 2px 5px;
+            border-radius: 4px;
+            background: var(--bg-page);
+            color: var(--text-main);
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        }
+
+        .notice {
+            border-color: var(--border-warn);
+            border-left: 5px solid var(--accent-warn);
+            background: var(--bg-warn);
+        }
+
+        .notice p { margin: 0; }
+
+        @media (max-width: 520px) {
+            main { padding: 24px 16px; }
+            h1 { font-size: 1.8rem; }
+            section, .notice { padding: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <a href="index.html" class="back">← Strona główna</a>
+        <h1>Pierwsze kroki w sieci</h1>
+        <p class="intro">Dwie szybkie zmiany w MeshCore Companion pomogą Twoim wiadomościom poprawnie poruszać się po sieci.</p>
+
+        <section>
+            <h2>1. Ustaw ścieżkę na 3 bajty</h2>
+            <ol>
+                <li>Otwórz <strong>Ustawienia</strong> (ikona koła zębatego) w aplikacji Companion.</li>
+                <li>W <strong>Network Settings</strong> ustaw <strong>Domyślny rozmiar hasha ścieżki</strong> na <strong>3 bajty</strong>.</li>
+                <li>Zapisz zmiany, klikając ikonę ✓.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>2. Ustaw scope dla kanału</h2>
+            <ol>
+                <li>Otwórz kanał, na którym chcesz pisać, i wybierz menu ⋮.</li>
+                <li>Wybierz <strong>Ustaw zakres regionu</strong> (<em>Set Region Scopes</em>) i wskaż swój region, np. <code>pl</code>, <code>pl/ds</code> lub <code>pl/ds/wro</code>.</li>
+                <li>Powtórz dla pozostałych kanałów. Scope jest ustawiany osobno dla każdego kanału.</li>
+            </ol>
+        </section>
+
+        <div class="notice">
+            <p><strong>Wiadomości bez scope są ograniczane.</strong> Od 1 stycznia 2027 zalecane ustawienie na przekaźnikach to <code>flood.max.unscoped 3</code>, więc wiadomości i adverty bez regionu będą ograniczone do 3 hop.</p>
+        </div>
+
+        <p>
+            <a href="companion-regiony.html">Zobacz instrukcję ze zrzutami ekranu</a>
+            · <a href="regiony.html">Poznaj dostępne regiony</a>
+        </p>
+    </main>
+</body>
+</html>
