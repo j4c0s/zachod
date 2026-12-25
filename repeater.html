@@ -547,7 +547,7 @@
                 <strong>📅 Harmonogram wprowadzania regionów na Zachodzie:</strong><br>
                 <ul style="margin: 8px 0 0 0; padding-left: 20px; color: inherit;">
                     <li><strong>Do 1 września:</strong> Wprowadzaliśmy regiony w przekaźnikach i powinno się już wysyłać wiadomości z odpowiednim do kanału zakresem "scope".</li>
-                    <li><strong>Od 1 listopada:</strong> Na przekaźnikach ustawiamy <code>flood.max.unscoped 5</code>. Wiadomości i adverty bez ustawionego regionu będą ograniczone do 5 hop.</li>
+                    <li><strong>Od 1 stycznia 2027:</strong> Zalecane ustawienie na przekaźnikach to <code>flood.max.unscoped 3</code>. Wiadomości i adverty bez ustawionego regionu będą ograniczone do 3 hop.</li>
                 </ul>
             </div>
 
@@ -726,7 +726,7 @@
             <div style="display: flex; flex-direction: column; gap: 8px; margin: 16px 0;">
                 <pre style="margin: 0;"><button class="btn-copy" onclick="copyCode(this)">kopiuj</button><code>set path.hash.mode 2</code></pre>
                 <pre style="margin: 0;"><button class="btn-copy" onclick="copyCode(this)">kopiuj</button><code>set flood.max 64</code></pre>
-                <pre style="margin: 0;"><button class="btn-copy" onclick="copyCode(this)">kopiuj</button><code>set flood.max.unscoped 5</code></pre>
+                <pre style="margin: 0;"><button class="btn-copy" onclick="copyCode(this)">kopiuj</button><code>set flood.max.unscoped 3</code></pre>
                 <pre style="margin: 0;"><button class="btn-copy" onclick="copyCode(this)">kopiuj</button><code>powersaving on</code></pre>
             </div>
         </div>
@@ -1070,7 +1070,7 @@
                         <div class="checklist-title">23. Ograniczenie ruchu bez regionu</div>
                         <div class="checklist-desc">Limitowanie przekazywania sygnałów, które nie mają wybranego regionu.</div>
                         <div class="checklist-commands">
-                            <pre><button class="btn-copy" onclick="copyChecklistCode(this, 'others-unscoped')">kopiuj</button><code>set flood.max.unscoped 5</code></pre>
+                            <pre><button class="btn-copy" onclick="copyChecklistCode(this, 'others-unscoped')">kopiuj</button><code>set flood.max.unscoped 3</code></pre>
                         </div>
                     </div>
                 </div>
